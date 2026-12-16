@@ -1,0 +1,21 @@
+\begin{table}[H]
+\centering\small
+\caption{OF-01 stiffness and load reconstruction at different sampling rates (percent).}
+\label{tab:sppsi_sampling}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Lrrrrr@{}}
+\toprule
+Hz & $q$ & $E_K$ & $E_{T_a}$
+& $D_{s,1}^{\rm OF}$ & $D_{s,2:4}^{\rm pseudo}$ \\
+\midrule
+20 & 1.00 & 4.47 & 3.19 & 0.15 & 1.38 \\
+10 & 2.00 & 1.36 & 3.06 & 0.15 & 2.33 \\
+5 & 4.00 & 8.31 & 2.93 & 0.21 & 2.77 \\
+\bottomrule
+\end{tabularx}
+\par\vspace{2pt}
+{\footnotesize Observations and references use the same polyphase
+anti-alias filter with linear endpoint extension.
+The load-increment covariance multiplier is $q=20/f_s$.
+Errors are evaluated on the corresponding sampling grid.}
+\end{table}

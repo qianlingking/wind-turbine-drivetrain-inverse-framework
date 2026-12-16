@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering\small
+\caption{Measured inputs, inference targets and prescribed mechanical parameters.}
+\label{tab:measurement_roles}\label{tab:quantity_roles}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}LLLL@{}}
+\toprule
+Quantity & Role & Stage I & Stage II \\
+\midrule
+$\omega_r$ & Measured rotor speed & Prescribed kinematic boundary & Endpoint-speed observation \\
+$\omega_g$ & Measured generator speed & Profile response & Endpoint-speed observation \\
+$T_g$ & Measured/referred generator torque & Known torque boundary & Known dynamic input \\
+$K_{\rm eq}$ & Slow structural target & Shared-scale identification & Fixed after stiffness mapping \\
+$T_a(t)$ & Unknown external load & Eliminated from structural objective & Stochastic state--input inference \\
+$\delta_i(t),\omega_{2:4}(t)$ & Hidden mechanical states & Only endpoint initial states profiled out & Distributed state reconstruction \\
+$T_{s,i}(t)$ & Internal transmitted load & Represented by aggregate compliance & Reconstructed by the constitutive law \\
+$J_i,C_i$ & Prescribed mechanical parameters & Endpoint aggregate quantities & Fixed; designated sensitivities tested \\
+\bottomrule
+\end{tabularx}
+\end{table}

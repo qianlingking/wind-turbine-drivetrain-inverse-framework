@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering\small
+\caption{Family-specific solver comparison on the common grid (percent).}
+\label{tab:v43_methods}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}LLrrrr@{}}
+\toprule
+Family & Method & $n$ & $E_{T_a}$ & $D_{s,1}^{\rm OF}$ & $D_{s,2:4}^{\rm pseudo}$ \\
+\midrule
+Five-mass & AKF--RTS &  8 & 0.71 & ---  & ---  \\
+Five-mass & WBI      &  8 & 2.20 & ---  & ---  \\
+Native OF & AKF--RTS & 16 & 4.49 & 0.21 & 2.39 \\
+Native OF & WBI      & 16 & 6.73 & ---  & ---  \\
+\bottomrule
+\end{tabularx}
+\par\vspace{2pt}
+{\footnotesize Results use the offset configuration without added measurement noise. The sample size $n$ counts independent scored trajectories. Native first-shaft discrepancies use RotTorq, and discrepancies for shafts 2--4 use the auxiliary pseudo-reference. WBI convergence statistics for clean observations are reported in Table~\ref{tab:wbi_guard_status}. Dashes indicate unreported metrics.}
+\end{table}

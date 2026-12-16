@@ -1,0 +1,9 @@
+PPR,quadrature,window_s,mount,gear,step_lss_rad_s,uniform_rounding_SD_lss,independent_endpoint_angle_SD_lss,assumption
+1024,4,0.05,low_speed_shaft,1.0,0.030679615757712823,0.008856442208174891,0.012524900685174454,conditional count resolution; not white Gaussian encoder noise or field validation
+1024,4,0.05,generator_shaft,97.0,0.00031628469853312187,9.130352791932878e-05,0.0001291226874760253,conditional count resolution; not white Gaussian encoder noise or field validation
+1024,4,0.1,low_speed_shaft,1.0,0.015339807878856412,0.004428221104087446,0.006262450342587227,conditional count resolution; not white Gaussian encoder noise or field validation
+1024,4,0.1,generator_shaft,97.0,0.00015814234926656094,4.565176395966439e-05,6.456134373801264e-05,conditional count resolution; not white Gaussian encoder noise or field validation
+2048,4,0.05,low_speed_shaft,1.0,0.015339807878856412,0.004428221104087446,0.006262450342587227,conditional count resolution; not white Gaussian encoder noise or field validation
+2048,4,0.05,generator_shaft,97.0,0.00015814234926656094,4.565176395966439e-05,6.456134373801264e-05,conditional count resolution; not white Gaussian encoder noise or field validation
+2048,4,0.1,low_speed_shaft,1.0,0.007669903939428206,0.002214110552043723,0.0031312251712936135,conditional count resolution; not white Gaussian encoder noise or field validation
+2048,4,0.1,generator_shaft,97.0,7.907117463328047e-05,2.2825881979832195e-05,3.228067186900632e-05,conditional count resolution; not white Gaussian encoder noise or field validation

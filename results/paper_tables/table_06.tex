@@ -1,0 +1,17 @@
+\begin{table}[H]
+\centering\small
+\caption{Family-specific AKF--RTS results on the common 2400-sample grid (percent).}
+\label{tab:sppsi_families}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Lrrrrr@{}}
+\toprule
+Family & $E_{T_a}$ & $E_\omega$ & $E_\delta$ & $D_{s,1}^{\rm OF}$ & $D_{s,1:4}^{\rm pseudo}$ \\
+\midrule
+Five-mass (8)       & 0.71 & 0.05 & 2.84 & ---  & ---  \\
+Native degraded (2) & 2.44 & ---  & ---  & 0.16 & 1.16 \\
+Native nominal (14) & 4.78 & ---  & ---  & 0.22 & 2.40 \\
+\bottomrule
+\end{tabularx}
+\par\vspace{2pt}
+{\footnotesize Results use the offset configuration. The five-mass row summarizes eight independent trajectories, with MC-ST/MS-1.0 counted once. Native first-shaft discrepancies use RotTorq, and four-shaft discrepancies use the auxiliary pseudo-reference.}
+\end{table}

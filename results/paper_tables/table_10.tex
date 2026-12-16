@@ -1,0 +1,16 @@
+\begin{table}[H]
+\centering\small
+\caption{State and load errors on the five-mass benchmark (percent).}
+\label{tab:matched_baseline_states}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Lrrrrr@{}}
+\toprule
+Method & $n$ & $E_\omega$ & $E_\delta$ & $E_{T_a}$ & $E_{s,1:4}$ \\
+\midrule
+AKF--RTS & 8 & 0.05                  & 2.84 & 0.71 & 0.18 \\
+WBI      & 8 & $5.77\times10^{-3}$    & 9.63 & 2.20 & ---  \\
+\bottomrule
+\end{tabularx}
+\par\vspace{2pt}
+{\footnotesize Results use the offset configuration and the common 2400-sample grid. Metrics use the generating state and load histories of eight independent five-mass trajectories, with MC-ST/MS-1.0 counted once. The dash denotes the unreported WBI shaft-torque metric.}
+\end{table}

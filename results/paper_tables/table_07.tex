@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering\small
+\caption{Native AKF--RTS stiffness-input controls on complete 2401-sample records (percent).}
+\label{tab:v40_Ksource}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}LLrrrr@{}}
+\toprule
+Family & $K$ input & $n$ & $E_{T_a}$ & $D_{s,1}^{\rm OF}$ & $D_{s,1:4}^{\rm pseudo}$ \\
+\midrule
+Native nominal  & Reference/nominal $K$    & 14 & 4.55 & 0.23 & 2.45 \\
+Native nominal  & Estimated $K$            & 14 & 4.78 & 0.22 & 2.40 \\
+Native degraded & Configured reference $K$ &  2 & 2.26 & 0.16 & 1.15 \\
+Native degraded & Nominal $K$              &  2 & 2.78 & 0.14 & 1.25 \\
+Native degraded & Estimated $K$            &  2 & 2.44 & 0.16 & 1.16 \\
+\bottomrule
+\end{tabularx}
+\par\vspace{2pt}
+{\footnotesize The configured reference stiffness is mapped to the prescribed four-shaft distribution. It equals the nominal stiffness in the nominal group. The two values differ in the degraded group. All controls use the offset damping and generator-side inertia.}
+\end{table}

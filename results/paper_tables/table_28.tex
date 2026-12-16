@@ -1,0 +1,25 @@
+\begin{table}[H]
+\centering\small
+\caption{WBI convergence under the offset configuration without added measurement noise.}
+\label{tab:wbi_guard_status}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Lrrrr@{}}
+\toprule
+Dataset
+& \makecell{Independent\\records}
+& \makecell{Converged/returned\\windows}
+& \makecell{Rate\\(\%)}
+& \makecell{Records passing\\all local tests} \\
+\midrule
+Five-mass       & 8  & 1128/3832 & 29.44 & 0/8  \\
+Native OpenFAST & 16 & 3562/7664 & 46.48 & 0/16 \\
+\bottomrule
+\end{tabularx}
+\par\vspace{2pt}
+{\footnotesize
+Each complete record contains 479 overlapping windows.
+MC-ST/MS-1.0 is counted once.
+The convergence rate is the fraction of returned windows
+satisfying the local convergence criterion.
+All returned trajectories contribute to the waveform-error statistics.}
+\end{table}

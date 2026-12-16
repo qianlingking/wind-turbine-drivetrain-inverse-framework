@@ -1,0 +1,17 @@
+\begin{table}[H]
+\centering\small
+\caption{Augmented Kalman filtering and smoothing at fixed IWJP stiffness without added measurement noise (percent).}
+\label{tab:kalman_horizon}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Lrrr@{}}
+\toprule
+Method & Five-mass $E_{T_a}$ & Native $E_{T_a}$ & Native $D_{s,1}^{\mathrm{OF}}$ \\
+\midrule
+IWJP--AKF (forward filtering)          & 2.332 & 5.509 & 0.236 \\
+IWJP with AKF--RTS (12-s smoothing)    & 0.707 & 4.487 & 0.213 \\
+IWJP--AKS (full-record smoothing)      & 0.715 & 4.486 & 0.213 \\
+\bottomrule
+\end{tabularx}
+\par\vspace{2pt}
+{\footnotesize All methods share the same IWJP stiffness estimates and use the offset configuration, with damping at 90\% and generator-side inertia at 105\% of their reference values. Five-mass means use eight independent trajectories, and native means use sixteen records. The native first-shaft metric uses the OpenFAST load channel.}
+\end{table}

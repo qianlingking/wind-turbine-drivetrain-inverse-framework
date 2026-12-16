@@ -1,0 +1,36 @@
+\begin{table}[H]
+\centering\small
+\caption{Core inverse errors under reference and perturbed mechanical parameters (percent).}
+\label{tab:reference_parameter_core_controls}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}LLrrr@{}}
+\toprule
+\multicolumn{5}{@{}l}{(a) Endpoint IWJP equivalent-stiffness errors} \\
+\midrule
+\multicolumn{2}{l}{Structural group} & Estimates & \makecell{Reference\\parameters} & \makecell{Assumed parameter\\offsets} \\
+\midrule
+\multicolumn{2}{l}{Native nominal (14 records)} & 1 & 0.61 & 4.59 \\
+\multicolumn{2}{l}{Native D80} & 1 & 0.45 & 5.19 \\
+\multicolumn{2}{l}{Native D90} & 1 & 0.69 & 4.87 \\
+\multicolumn{2}{l}{Five-mass (8 trajectories)} & 8 & 6.81 & 2.72 \\
+\midrule
+\multicolumn{5}{@{}l}{(b) Aerodynamic-torque errors} \\
+\midrule
+Family & Method & n & \makecell{Reference\\parameters} & \makecell{Assumed parameter\\offsets} \\
+\midrule
+Five-mass & AKF--RTS & 8 & 0.82 & 0.71 \\
+Five-mass & WBI & 8 & 2.14 & 2.20 \\
+Native OF & AKF--RTS & 16 & 4.42 & 4.49 \\
+Native OF & WBI & 16 & 6.67 & 6.73 \\
+\midrule
+\multicolumn{5}{@{}l}{(c) AKF--RTS shaft-torque scores with separate references} \\
+\midrule
+Target & Scoring reference & n & \makecell{Reference\\parameters} & \makecell{Assumed parameter\\offsets} \\
+\midrule
+Five-mass $T_{s,1:4}$ & Generating truth & 8 & 0.16 & 0.18 \\
+Native $T_{s,1}$ & Native RotTorq & 16 & 0.17 & 0.21 \\
+Native $T_{s,2:4}$ & Auxiliary model & 16 & 2.45 & 2.39 \\
+\bottomrule
+\end{tabularx}
+\par\vspace{2pt}{\footnotesize Reference parameters are unperturbed; assumed parameter offsets use $C_{\rm assumed}=0.9C_{\rm ref}$ and $J_{g,\rm assumed}=1.05J_{g,\rm ref}$. Observations and scoring references are identical. Panel (a) reports one shared nominal estimate, independent degraded fits and a mean over eight controlled fits. Panels (b,c) use the common 2400-sample grid and count MC-ST/MS-1.0 once. Native internal-shaft scores quantify auxiliary-model agreement and are distinct from generating-truth and native-load comparisons.}
+\end{table}

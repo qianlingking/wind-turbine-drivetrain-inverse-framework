@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering\small
+\caption{Numerical settings for Stage-II sequential state--load reconstruction.}
+\label{tab:sppsi_settings}
+\begin{tabularx}{\linewidth}{@{}p{0.32\linewidth}L@{}}
+\toprule Item & Implementation setting \\
+\midrule
+Per-record extent & 120~s; 2401 processed timestamps at 20~Hz; ten 12-s windows (nine $\times$ 240, last $\times$ 241 samples) \\
+Latent state & Four twists, five angular speeds, one aerodynamic torque; ten Gaussian coordinates \\
+Stiffness & IWJP estimate shared within each structural group and fixed during reconstruction; rate-specific and stiffness-input controls use their stated configurations \\
+Known forcing & Measured generator torque $T_g$ via exact FOH transition \\
+Unknown forcing & $T_a$ random walk, zero initial mean, initial SD $10^6$~N\,m \\
+Random-walk covariance & $(10^5~\mathrm{N\,m})^2\mathbf b_a\mathbf b_a^{\mathsf T}$ per 20-Hz step, process multiplier one unless explicitly varied \\
+Observation scale & Clean likelihood SD $\sqrt{10^{-7}}$ rad/s; noisy likelihood uses the mean of the two channel-specific injected RMS noise SDs \\
+Observations & Endpoint $\omega_1,\omega_5$; NaN means absent likelihood row \\
+Local inference & Forward Kalman filter, Joseph covariance update, local RTS backward recursion \\
+Transport & Filtered terminal mean/covariance, propagated one sample to the next window before its measurement update \\
+Backward horizon & Local 12-s window; forward posterior transfer between windows \\
+Outputs & Full-record $T_a$, four $T_{s,i}$, $\bm\omega$, $\bm\delta$ and relative speeds \\
+\bottomrule\end{tabularx}\end{table}

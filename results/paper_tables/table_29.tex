@@ -1,0 +1,29 @@
+\begin{table}[H]
+\centering\small
+\caption{OF-01 ablation of WBI within-window updating.}
+\label{tab:wbi_fixed_prior_ablation}
+\begin{tabularx}{\linewidth}{@{}Lrrrr@{}}
+\toprule
+Speed noise &
+\makecell{Recursive WBI\\$E_{T_a}$ (\%)} &
+\makecell{Fixed-prior WBI\\$E_{T_a}$ (\%)} &
+\makecell{Fixed-prior WBI\\$E_K$ (\%)} &
+\makecell{Fixed-prior WBI\\Converged windows} \\
+\midrule
+Clean & 4.43 & 9.83 & 8.97 & 479/479 \\
+1\% & 816.75 & 117.10 & 81.73 & 1437/1437 \\
+3\% & 888.90 & 94.21 & 87.89 & 1436/1437 \\
+\bottomrule
+\end{tabularx}
+\vspace{3pt}
+\begin{minipage}{\textwidth}
+\footnotesize
+All tests use OF-01 with ten-sample windows and five-sample
+overlap. Noisy results are averaged over three seeds.
+The fixed-prior variant recomputes each local posterior from
+the same window-entry prior.
+Both variants use observation-noise standard deviations matched
+to the injected noise level; the clean case uses the 1\% RMS
+likelihood setting. Convergence counts aggregate all evaluated windows.
+\end{minipage}
+\end{table}

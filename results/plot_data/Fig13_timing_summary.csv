@@ -1,0 +1,19 @@
+offset_family,tau_s_parsed,score_domain,E_Ta_mean_pct,E_Ts_concat_pct,Ts_reference_kind
+D-R,-0.8,"full 120-s record, 2401 samples",3.7764917599867713,1.922107110861712,four-shaft pseudo reference
+D-R,-0.6,"full 120-s record, 2401 samples",3.6799640674694474,1.352547406902436,four-shaft pseudo reference
+D-R,-0.4,"full 120-s record, 2401 samples",3.170590491779839,1.1597007242782278,four-shaft pseudo reference
+D-R,-0.2,"full 120-s record, 2401 samples",2.9240269348976877,3.3458161983429915,four-shaft pseudo reference
+D-R,0.0,"full 120-s record, 2401 samples",3.1953697610361336,1.3475703564325685,four-shaft pseudo reference
+D-R,0.2,"full 120-s record, 2401 samples",2.949639370906509,3.189675911318674,four-shaft pseudo reference
+D-R,0.4,"full 120-s record, 2401 samples",3.1917389328627146,3.220351277843488,four-shaft pseudo reference
+D-R,0.6,"full 120-s record, 2401 samples",3.737435776045847,3.3675936691584933,four-shaft pseudo reference
+D-R,0.8,"full 120-s record, 2401 samples",3.752294078025635,3.3106044167205866,four-shaft pseudo reference
+D-Tg,-0.8,"full 120-s record, 2401 samples",3.3758968572833656,2.096963202550619,four-shaft pseudo reference
+D-Tg,-0.6,"full 120-s record, 2401 samples",3.3837853695087063,1.8789086336206984,four-shaft pseudo reference
+D-Tg,-0.4,"full 120-s record, 2401 samples",3.1962023882096258,1.6689461019568863,four-shaft pseudo reference
+D-Tg,-0.2,"full 120-s record, 2401 samples",3.135328210129328,1.4519759021890029,four-shaft pseudo reference
+D-Tg,0.0,"full 120-s record, 2401 samples",3.1953697610361336,1.3475703564325685,four-shaft pseudo reference
+D-Tg,0.2,"full 120-s record, 2401 samples",3.07332612492628,1.4872251356333763,four-shaft pseudo reference
+D-Tg,0.4,"full 120-s record, 2401 samples",3.245025191750923,1.6539922573087498,four-shaft pseudo reference
+D-Tg,0.6,"full 120-s record, 2401 samples",3.3709412902507245,1.8287613023634308,four-shaft pseudo reference
+D-Tg,0.8,"full 120-s record, 2401 samples",3.304894798006345,2.1184783890749457,four-shaft pseudo reference

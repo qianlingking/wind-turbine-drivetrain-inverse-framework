@@ -1,0 +1,45 @@
+\begin{table}[H]
+\centering\small
+\caption{Group-specific stiffness and load errors under the offset configuration on complete records (percent).}
+\label{tab:v40_noise}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Lrrrrrr@{}}
+\toprule
+Group & Noise (\%) & $E_K$ & $E_{T_a}$
+& $D_{s,1}^{\rm OF}$ & $D_{s,2:4}^{\rm pseudo}$
+& Seeds scored \\
+\midrule
+Nominal14 & 0
+& $4.59$ & $4.78$ & $0.22$ & $2.56$ & 1/1 \\
+Nominal14 & 1
+& $80.00\pm0.00$ & $4.39\pm0.06$
+& $1.64\pm0.02$ & $8.97\pm1.51$ & 3/3 \\
+Nominal14 & 3
+& $80.00\pm0.00$ & $5.65\pm0.14$
+& $2.19\pm0.11$ & $16.03\pm2.38$ & 3/3 \\
+D80 & 0
+& $5.19$ & $2.22$ & $0.16$ & $1.13$ & 1/1 \\
+D80 & 1
+& $69.06\pm3.88$ & $3.21\pm0.08$
+& $1.09\pm0.05$ & $9.62\pm6.84$ & 3/3 \\
+D80 & 3
+& $68.99\pm3.88$ & $4.48\pm0.33$
+& $1.68\pm0.17$ & $17.22\pm6.45$ & 3/3 \\
+D90 & 0
+& $4.87$ & $2.66$ & $0.15$ & $1.19$ & 1/1 \\
+D90 & 1
+& $70.95\pm7.03$ & $3.23\pm0.19$
+& $1.20\pm0.08$ & $12.27\pm9.02$ & 3/3 \\
+D90 & 3
+& $70.89\pm6.82$ & $4.35\pm0.35$
+& $1.95\pm1.33$ & $21.00\pm9.54$ & 3/3 \\
+\bottomrule
+\end{tabularx}
+\par\vspace{2pt}
+{\footnotesize Scores use complete 2401-sample records.
+Noisy entries report mean $\pm$ sample SD across three seeds.
+For the nominal group, record-level errors are averaged within
+each seed before computing seed statistics.
+D80 and D90 use independent structural fits.
+All planned seeds return results.}
+\end{table}

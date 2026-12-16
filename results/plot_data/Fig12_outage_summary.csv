@@ -1,0 +1,16 @@
+outage_configuration,duration_s,center_s,score_domain,E_Ta_mean_pct,E_Ts_concat_pct,Ts_reference_kind
+Rotor-speed channel (C-R),0,60.0,"full 120-s record, 2401 samples",3.1953697610361336,1.3475703564325685,four-shaft pseudo reference
+Rotor-speed channel (C-R),4,60.0,"full 120-s record, 2401 samples",3.187753736184341,1.3463266767847468,four-shaft pseudo reference
+Rotor-speed channel (C-R),8,60.0,"full 120-s record, 2401 samples",3.1843714208904164,1.3452811955125803,four-shaft pseudo reference
+Rotor-speed channel (C-R),16,60.0,"full 120-s record, 2401 samples",3.1792967912474133,1.343463136201774,four-shaft pseudo reference
+Rotor-speed channel (C-R),24,60.0,"full 120-s record, 2401 samples",3.178707664655466,1.3418771319496738,four-shaft pseudo reference
+Generator-speed channel (C-G),0,60.0,"full 120-s record, 2401 samples",3.1953697610361336,1.3475703564325685,four-shaft pseudo reference
+Generator-speed channel (C-G),4,60.0,"full 120-s record, 2401 samples",3.1294188595116275,1.333509390230053,four-shaft pseudo reference
+Generator-speed channel (C-G),8,60.0,"full 120-s record, 2401 samples",3.0598160923050104,1.308112830578693,four-shaft pseudo reference
+Generator-speed channel (C-G),16,60.0,"full 120-s record, 2401 samples",2.940682171463845,1.2667663080495797,four-shaft pseudo reference
+Generator-speed channel (C-G),24,60.0,"full 120-s record, 2401 samples",2.839054120937986,1.2308127606349637,four-shaft pseudo reference
+Both speed channels (C-B),0,60.0,"full 120-s record, 2401 samples",3.1953697610361336,1.3475703564325685,four-shaft pseudo reference
+Both speed channels (C-B),4,60.0,"full 120-s record, 2401 samples",3.1562855315144844,1.3320707342547875,four-shaft pseudo reference
+Both speed channels (C-B),8,60.0,"full 120-s record, 2401 samples",3.1194748052800643,1.2967789427573475,four-shaft pseudo reference
+Both speed channels (C-B),16,60.0,"full 120-s record, 2401 samples",3.516543314864933,1.259533196367679,four-shaft pseudo reference
+Both speed channels (C-B),24,60.0,"full 120-s record, 2401 samples",11.680109366312966,1.872346595127868,four-shaft pseudo reference

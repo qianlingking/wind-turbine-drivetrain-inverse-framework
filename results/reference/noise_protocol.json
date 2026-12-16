@@ -1,0 +1,15 @@
+{
+  "tasks": 54,
+  "parameters": "reference",
+  "channels": [
+    "both",
+    "generator_only",
+    "rotor_only"
+  ],
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "MC_purpose": "model-consistent local uncertainty calibration, not evidence of physical accuracy"
+}

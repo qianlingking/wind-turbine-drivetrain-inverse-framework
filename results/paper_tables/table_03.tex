@@ -1,0 +1,38 @@
+\begin{table}[H]
+\centering\small
+\caption{Wind conditions for native OpenFAST records and torque excitations for five-mass cases.}
+\label{tab:benchmark_scenarios}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}LLLLL@{}}
+\toprule
+Record & Scenario & Mean wind (m/s) & Wind CV (\%) & Pitch (deg) \\
+\midrule
+OF-01 & Smooth increase & 10.33 & 16.45 & 0.00--4.28 \\
+OF-02 & Smooth decrease & 9.67 & 17.59 & 0.00--3.60 \\
+OF-03 & Staged increase & 11.80 & 13.09 & 0.00--8.09 \\
+OF-04-S1--S3 & Below-rated stochastic & 7.77--8.28 & 8.27--12.57 & 0.00--0.00 \\
+OF-05-S1--S3 & Near-rated stochastic & 11.36--11.47 & 6.35--9.09 & -0.01--5.23 \\
+OF-06-S1--S3 & Above-rated stochastic & 13.93--14.45 & 7.53--9.33 & -0.01--11.52 \\
+OF-07 & Below-rated gust & 8.10 & 4.62 & 0.00--0.00 \\
+OF-08 & Above-rated gust & 14.10 & 2.65 & 3.93--12.59 \\
+OF-01-D80 & Native stiffness 0.8 & 10.33 & 16.45 & 0.00--4.28 \\
+OF-01-D90 & Native stiffness 0.9 & 10.33 & 16.45 & 0.00--4.28 \\
+\midrule
+MC-G & Gust-like torque pulse & --- & --- & --- \\
+MC-MS & Multisine torque excitation & --- & --- & --- \\
+MC-ST & Smooth torque transition & --- & --- & --- \\
+MC-LE & Weak torque excitation & --- & --- & --- \\
+MS-0.8--1.2 & MC-ST excitation with scaled stiffness & --- & --- & --- \\
+\bottomrule
+\end{tabularx}
+\par\vspace{2pt}
+{\footnotesize
+Ranges cover each scenario group. Wind CV is the sample standard deviation
+of wind speed divided by its 120-s mean, expressed as a percentage.
+OF-04--OF-06 use TurbSim IECKAI/NTM with a prescribed hub turbulence
+intensity of 10\%. D80 and D90 are coupled stiffness-variation simulations.
+The five-mass cases use prescribed aerodynamic and generator torque histories
+to drive the five-mass drivetrain model. Dashes indicate that wind-speed
+and blade-pitch statistics do not apply to these simulations.
+\par}
+\end{table}

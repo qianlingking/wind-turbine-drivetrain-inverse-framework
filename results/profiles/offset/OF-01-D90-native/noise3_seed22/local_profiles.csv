@@ -1,0 +1,11 @@
+dataset,window_id,alpha_local,information,eligible,at_boundary,optimization_converged
+OF-01-D90-native,1,0.2,0.0,False,True,True
+OF-01-D90-native,2,0.2,0.005993491744233152,False,True,True
+OF-01-D90-native,3,0.22610055420568995,0.00730048469997982,True,False,True
+OF-01-D90-native,4,0.2261341713553976,0.007215873951901819,True,False,True
+OF-01-D90-native,5,0.3102868241970786,0.006236021426299714,True,False,True
+OF-01-D90-native,6,0.33044514442100903,0.014974875725826118,True,False,True
+OF-01-D90-native,7,0.2,0.0,False,True,True
+OF-01-D90-native,8,0.24530960352425407,0.014013712839912316,True,False,True
+OF-01-D90-native,9,0.2,0.0028627882280940838,False,True,True
+OF-01-D90-native,10,0.2,0.0,False,True,True

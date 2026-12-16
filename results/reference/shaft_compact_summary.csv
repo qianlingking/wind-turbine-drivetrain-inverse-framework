@@ -1,0 +1,5 @@
+shaft,reference,mean,minimum,maximum,configuration,n
+1,native RotTorq,0.21304375,0.1021,0.3425,offset,16
+2,auxiliary model,1.66203125,0.5864,2.9882,offset,16
+3,auxiliary model,1.6668124999999998,0.5805,2.9689,offset,16
+4,auxiliary model,3.2272874999999996,0.5756,12.6527,offset,16

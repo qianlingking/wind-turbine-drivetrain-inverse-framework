@@ -1,0 +1,30 @@
+\begin{table}[H]
+\centering\small
+\caption{Equivalent-stiffness identification under different
+aggregation rules with reference parameters.}
+\label{tab:aggregation_reference}
+\setlength{\tabcolsep}{6pt}
+\begin{tabularx}{\linewidth}{@{}Lrrr@{}}
+\toprule
+Group or statistic & IWJP & WP-IWP & Arithmetic mean \\
+\midrule
+\multicolumn{4}{@{}l}{(a) Five-mass benchmark} \\
+\midrule
+Mean error (\%)              & 6.81 & 6.58 & 8.19 \\
+Standard deviation (pp)      & 1.60 & 2.50 & 3.75 \\
+Maximum error (\%)           & 9.37 & 9.96 & 10.99 \\
+Cases with the lowest error & 5/8 & 1/8 & 2/8 \\
+\midrule
+\multicolumn{4}{@{}l}{(b) Native OpenFAST} \\
+\midrule
+Nominal (\%)                 & 0.61 & 0.61 & 0.67 \\
+D80 (\%)                     & 0.45 & 0.36 & 0.22 \\
+D90 (\%)                     & 0.69 & 0.63 & 0.50 \\
+\bottomrule
+\end{tabularx}
+\par\vspace{2pt}
+\begin{minipage}{0.95\linewidth}
+\footnotesize
+Panel (a) summarizes absolute relative stiffness errors across eight independent five-mass trajectories. The sample standard deviation is expressed in percentage points (pp). Panel (b) reports one shared estimate for the fourteen nominal records and separate estimates for D80 and D90. All comparisons use reference mechanical parameters without added measurement noise. The lowest-error counts are determined from unrounded estimates for each trajectory.
+\end{minipage}
+\end{table}
